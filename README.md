@@ -11,7 +11,7 @@ Johannes Köhler,  Melanie Zeilinger "A model predictive control framework with 
 - [CasADi](https://web.casadi.org/) + [IPOPT](https://coin-or.github.io/Ipopt/) solve nonlinear MPC problems
 
 
-# Linear_MassSrping
+# Linear_MassSpring
  - **main.m** runs the offline design, closed-loop simulations and computational timings
 
  - **analyse_results.m** generates plots and quantitative results (comp. times, performance, etc.)
